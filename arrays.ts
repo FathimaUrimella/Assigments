@@ -23,9 +23,9 @@ let semesterResult: (string[] | number[])[][] = [
 ];
 
 // Access Semester 3, fourth and fifth subject's names
-console.log("Semester 3 Subject 4 name is:", semesterResult[2]?.[0]?.[3]);
-console.log("Semester 3 Subject 5 name is:", semesterResult[2]?.[0]?.[4]);
+console.log("Semester 3 Subject 4 name is:", semesterResult[2][0][3]);
+console.log("Semester 3 Subject 5 name is:", semesterResult[2][0][4]);
 
 // Access Semester 5, third and sixth subject's marks
-console.log("Semester 5 Subject 3 marks is:", semesterResult[4]?.[1]?.[2]);
-console.log("Semester 5 Subject 6 marks is:", semesterResult[4]?.[1]?.[5]);
+console.log("Semester 5 Subject 3 marks is:", semesterResult[4][1][2]);
+console.log("Semester 5 Subject 6 marks is:", semesterResult[4][1][5]);
