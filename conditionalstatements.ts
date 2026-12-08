@@ -16,7 +16,7 @@ function loanEligibilityCheck(customerName : string ,creditScore : number,income
                 }
                 else
                 {
-                    console.log("Loan is denied bases on DTI ratio")
+                    console.log("Loan is denied based on DTI ratio")
                 }
             }
         
